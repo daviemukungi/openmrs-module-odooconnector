@@ -1,0 +1,6 @@
+/home/davie/Bahmni/mobitec_dev/openmrs-module-odooconnector/api/src/main/java/org/openmrs/module/odooconnector/api/dao/OdooconnectorDao.java
+/home/davie/Bahmni/mobitec_dev/openmrs-module-odooconnector/api/src/main/java/org/openmrs/module/odooconnector/Item.java
+/home/davie/Bahmni/mobitec_dev/openmrs-module-odooconnector/api/src/main/java/org/openmrs/module/odooconnector/OdooconnectorConfig.java
+/home/davie/Bahmni/mobitec_dev/openmrs-module-odooconnector/api/src/main/java/org/openmrs/module/odooconnector/OdooconnectorActivator.java
+/home/davie/Bahmni/mobitec_dev/openmrs-module-odooconnector/api/src/main/java/org/openmrs/module/odooconnector/api/OdooconnectorService.java
+/home/davie/Bahmni/mobitec_dev/openmrs-module-odooconnector/api/src/main/java/org/openmrs/module/odooconnector/api/impl/OdooconnectorServiceImpl.java
