@@ -50,8 +50,8 @@ public class OdooConnectorController {
 	@RequestMapping(value = "/patient-balance", method = RequestMethod.GET)
 	public @ResponseBody
 	SimpleObject onGet(@RequestParam String identifier) throws IOException {
-		String getUrl = "http://20.164.0.190:8069/api/wallet/info?patient=" + identifier;
-		String authUrl = "http://20.164.0.190:8069/web/session/authenticate";
+		String getUrl = "http://156.67.24.33:8069/api/wallet/info?patient=" + identifier;
+		String authUrl = "http://156.67.24.33:8069/web/session/authenticate";
 		SimpleObject simpleObject = new SimpleObject();
 		
 		String authDetailsJson = "{\n" + "    \"jsonrpc\": \"2.0\",\n" + "    \"method\": \"call\",\n"
