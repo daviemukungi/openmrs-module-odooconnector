@@ -94,5 +94,23 @@
 		<legacyUiVersion>1.13.0</legacyUiVersion>
 		<webservices.restModuleVersion>2.39.0</webservices.restModuleVersion>
 		<okhttpVersion>4.9.1</okhttpVersion>
+
+	    <maven.compiler.source>1.8</maven.compiler.source>
+        <maven.compiler.target>1.8</maven.compiler.target>
     </properties>
+
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <configuration>
+                        <source>1.8</source>
+                        <target>1.8</target>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
 </project>
