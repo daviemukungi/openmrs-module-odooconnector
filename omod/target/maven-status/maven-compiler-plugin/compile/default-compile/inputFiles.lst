@@ -1,2 +1,15 @@
 /Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/extension/html/AdminList.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/controller/DrugStockController.java
 /Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/controller/OdooConnectorController.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/controller/OdooProxyResponses.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/controller/PharmacyProviderController.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/controller/ProductPriceController.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/controller/StockLevelController.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/model/DrugStockInfo.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/model/PharmacyProvider.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/service/DrugStockService.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/service/OdooApiClient.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/service/OdooResponses.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/service/PharmacyProviderService.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/service/ProductPriceService.java
+/Users/daviemukungi/Documents/Software-Development/Bahmni/moment/momentRepos/openmrs-module-odooconnector/omod/src/main/java/org/openmrs/module/odooconnector/web/service/StockLevelService.java

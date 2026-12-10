@@ -1,2 +1,16 @@
+org/openmrs/module/odooconnector/web/service/OdooApiClient$Result.class
+org/openmrs/module/odooconnector/web/model/DrugStockInfo.class
+org/openmrs/module/odooconnector/web/controller/DrugStockController.class
+org/openmrs/module/odooconnector/web/service/DrugStockService.class
+org/openmrs/module/odooconnector/web/controller/OdooProxyResponses.class
+org/openmrs/module/odooconnector/web/controller/ProductPriceController.class
+org/openmrs/module/odooconnector/web/service/StockLevelService.class
+org/openmrs/module/odooconnector/web/controller/StockLevelController.class
+org/openmrs/module/odooconnector/web/controller/PharmacyProviderController.class
+org/openmrs/module/odooconnector/web/service/OdooResponses.class
+org/openmrs/module/odooconnector/web/service/OdooApiClient.class
+org/openmrs/module/odooconnector/web/model/PharmacyProvider.class
+org/openmrs/module/odooconnector/web/service/PharmacyProviderService.class
+org/openmrs/module/odooconnector/web/service/ProductPriceService.class
 org/openmrs/module/odooconnector/extension/html/AdminList.class
 org/openmrs/module/odooconnector/web/controller/OdooConnectorController.class
