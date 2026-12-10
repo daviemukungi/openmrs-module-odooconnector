@@ -49,7 +49,7 @@
 	 /Required Privileges -->
 
 
-	<!-- Required Global Properties 
+	<!-- Required Global Properties
 	<globalProperty>
 		<property>@MODULE_ID@.someProperty</property>
 		<defaultValue></defaultValue>
@@ -60,6 +60,48 @@
 		</description>
 	</globalProperty>
 	/Required Global Properties -->
+
+	<!-- Drug stock availability settings -->
+	<globalProperty>
+		<property>odooconnector.stock.apiBaseUrl</property>
+		<defaultValue>http://84.247.161.29:8069</defaultValue>
+		<description>
+			Base URL of the drug stock availability API, used to look up the quantity on hand
+			for a drug while prescribing/dispensing. Combined with odooconnector.stock.apiPath
+			and the drug's UUID to form the full request URL:
+			{apiBaseUrl}{apiPath}/{drugUuid}?payment_type={paymentType}
+		</description>
+	</globalProperty>
+	<globalProperty>
+		<property>odooconnector.stock.apiPath</property>
+		<defaultValue>/api/available-quantity</defaultValue>
+		<description>
+			Path of the drug stock availability endpoint, appended to odooconnector.stock.apiBaseUrl.
+			The drug's UUID is appended as the final path segment.
+		</description>
+	</globalProperty>
+	<globalProperty>
+		<property>odooconnector.stock.paymentType</property>
+		<defaultValue>cash</defaultValue>
+		<description>
+			Value sent as the payment_type query parameter on every stock availability request.
+		</description>
+	</globalProperty>
+	<globalProperty>
+		<property>odooconnector.stock.connectTimeoutSeconds</property>
+		<defaultValue>5</defaultValue>
+		<description>
+			Max seconds to wait for the TCP connection to the stock availability API to establish.
+		</description>
+	</globalProperty>
+	<globalProperty>
+		<property>odooconnector.stock.readTimeoutSeconds</property>
+		<defaultValue>5</defaultValue>
+		<description>
+			Max seconds to wait for the stock availability API's response once the request has
+			been sent.
+		</description>
+	</globalProperty>
 	
 	<!--
 	<dwr>

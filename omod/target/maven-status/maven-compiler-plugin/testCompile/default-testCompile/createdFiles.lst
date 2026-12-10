@@ -1,1 +1,14 @@
+org/openmrs/module/odooconnector/web/controller/StockLevelAndPriceControllerTest$2.class
 org/openmrs/module/odooconnector/AdminListExtensionTest.class
+org/openmrs/module/odooconnector/web/service/OdooApiClientTest.class
+org/openmrs/module/odooconnector/web/service/StockLevelAndPriceServiceTest.class
+org/openmrs/module/odooconnector/web/service/StockLevelAndPriceServiceTest$1.class
+org/openmrs/module/odooconnector/web/controller/StockLevelAndPriceControllerTest$1.class
+org/openmrs/module/odooconnector/web/service/DrugStockServiceTest.class
+org/openmrs/module/odooconnector/web/controller/DrugStockControllerTest$1.class
+org/openmrs/module/odooconnector/web/controller/DrugStockControllerTest.class
+org/openmrs/module/odooconnector/web/service/PharmacyProviderServiceTest.class
+org/openmrs/module/odooconnector/web/controller/PharmacyProviderControllerTest$1.class
+org/openmrs/module/odooconnector/web/controller/StockLevelAndPriceControllerTest.class
+org/openmrs/module/odooconnector/web/controller/PharmacyProviderControllerTest.class
+org/openmrs/module/odooconnector/web/service/StockLevelAndPriceServiceTest$StubClient.class
